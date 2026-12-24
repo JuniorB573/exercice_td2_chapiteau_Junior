@@ -1,5 +1,3 @@
-
-
 def solution(terrain):
     lignes = len(terrain)
     colonnes = len(terrain[0])
